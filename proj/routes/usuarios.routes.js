@@ -6,10 +6,10 @@ const usuariosController = require('../controllers/usuarios.controller');
 
 router.get('/', usuariosController.listar);
 
-router.get('/', usuariosController.cadastrar);
+router.post('/', usuariosController.cadastrar);
 
 router.get('/:id', usuariosController.buscarPorId);
 
-router.get('/:id', usuariosController.remover);
+router.delete('/:id', usuariosController.remover);
 
 module.exports = router;
